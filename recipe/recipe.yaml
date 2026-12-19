@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.1.37"
+  version: "7.1.38"
 
 package:
   name: pysnmp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/lextudio/pysnmp/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: ef004a760037b2e9e27ef6cdcc40866818f61d62c84540409d5a948647353c32
+  sha256: 633cd20fc0a471ab2e3ca02c48fb5dad6c2aba1c6a23ab9a7f35c5c2ada5a6a4
 
 build:
   number: 0
